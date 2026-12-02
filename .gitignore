@@ -1,0 +1,5 @@
+env/
+__pycache__/
+.vscode/
+profiles.json
+learning_history.json
